@@ -1,7 +1,7 @@
 ## YAML request/response  file format
-Eeach yaml file contains configuration for the request and the response.
+Each YAML file stored in the [inout directory](https://github.com/oarrabi/mockpy/wiki/General-discription#inout-directory) contains configuration for the request and the response.
 
-### Request
+### Request configuration
 The request can have any of these matchers.
 
 #### URL and Method matching
@@ -55,7 +55,7 @@ Matching a body that contains "SomeString" can be done as following
     response:
         status: 200
 
-### Response
+### Response configuration
 The YAML file can specify what status, header and body to return.
 
 #### Status
