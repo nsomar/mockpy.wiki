@@ -1,4 +1,4 @@
-# General operation
+# General discription
 
 Mockpy matches the request received with the list of YAML files stored in the provided `inout` directory. When a request is received, it gets matched with a specific YAML configuration. This YAML file can either contain the response to return, or it could define the name of a json/image/html to return, this file is located inside the `res` directory.
 
