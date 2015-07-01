@@ -15,5 +15,7 @@ The `inout` location and `res` locations can be changed by passing the correct c
 ## inout directory
 This directory, as stated above, contains a list of YAML files, each file defines the matching parameter to be used on the received response.
 
+Check [YAML request response file format](https://github.com/oarrabi/mockpy/wiki/YAML-request-response--file-format) for more information about the YAML configuration format.
+
 ## Res directory
 `res` directory includes all the static files that we want to serve in the response. When we specify a `body_image` or `body_file`, the file specified must exist in the `res` directory
