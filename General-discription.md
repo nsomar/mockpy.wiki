@@ -10,7 +10,7 @@ The normal directory structure looks like the following:
         res\
             Static files
 
-The `inout` location and `res` locations can be changed by passing the correct command line arguments, check bla bla for more details.
+The `inout` location and `res` locations can be changed by passing the correct command line arguments, check [mockpy command line configurations](https://github.com/oarrabi/mockpy/wiki/mockpy-command-line-configurations) for more details.
 
 ## inout directory
 This directory, as stated above, contains a list of YAML files, each file defines the matching parameter to be used on the received response.
