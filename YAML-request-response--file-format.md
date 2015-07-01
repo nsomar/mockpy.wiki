@@ -1,4 +1,3 @@
-## YAML request/response  file format
 Each YAML file stored in the [inout directory](https://github.com/oarrabi/mockpy/wiki/General-discription#inout-directory) contains configuration for the request and the response.
 
 ### Request configuration
