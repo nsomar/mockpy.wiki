@@ -15,14 +15,16 @@ The above catches all the GET request that has `sample/matching` in its URL
 Matching multiple headers
 
     request:
-        Authorization: Bearer.*123
+        headers:
+            Authorization: Bearer.*123
     response:
         status: 200
 
 Matching multiple headers, partial matching
 
     request:
-        Auth.*: B.*123
+        headers:
+            Auth.*: B.*123
     response:
         status: 200
 
